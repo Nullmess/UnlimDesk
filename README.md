@@ -34,7 +34,7 @@
 ## ✨ Features
 
 - Desktop interface for Unlim Cloud
-- Native application experience powered by Electron
+- Native application experience powered by Tauri and Rust
 - Dedicated window independent from the browser
 - Windows, Linux and macOS builds
 - Integrated session logout
@@ -51,60 +51,52 @@ To use this project, follow the steps below from the project directory.
 
 ### 1️⃣ Install dependencies
 
-Install the required dependencies:
+Install the [Rust toolchain](https://rustup.rs/):
 
 ```shell
-npm install
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 ```
+
+On Linux, install the WebKitGTK development packages required by Tauri. See the [Tauri prerequisites](https://v2.tauri.app/start/prerequisites/).
 
 Run UnlimDesk:
 
 ```shell
-npm start
-```
-
-Development mode:
-
-```shell
-npm run dev
-```
-
-Run the desktop application:
-
-```shell
-npm run app
+cargo run
 ```
 
 ### 2️⃣ Build the application
 
+The build must be run on the target operating system. Each platform produces its own folder in `build/`.
+
 #### Windows
 
 ```shell
-npm run build-win
+./src/package.sh
 ```
 
-The generated application is written to: `UnlimDesk-win32-x64/`
+The generated application is written to: `build/UnlimDesk-windows-x64/`
 
 #### Linux
 
 ```shell
-npm run build-lin
+./src/package.sh
 ```
 
-The generated application is written to: `UnlimDesk-linux-x64/`
+The generated application is written to: `build/UnlimDesk-linux-x64/`
 
 #### macOS
 
 ```shell
-npm run build-mac
+./src/package.sh
 ```
 
-The generated application is written to: `UnlimDesk-darwin-x64/`
+The generated application is written to: `build/UnlimDesk-macos-x64/`
 
-#### All platforms
+#### Clean
 
 ```shell
-npm run build-all
+cargo clean
 ```
 
 ---
