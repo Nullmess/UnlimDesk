@@ -5,5 +5,5 @@ UnlimDesk-darwin-x64/
 npm-debug.log*
 .DS_Store
 Thumbs.db
-target/
+build/
 src/gen/
