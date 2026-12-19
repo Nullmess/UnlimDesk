@@ -6,8 +6,6 @@
     <strong>UnlimDesk</strong>
 </h1>
 
----
-
 <p align="center">
     ☁️ Unlim Cloud desktop client powered by Telegram storage.
 </p>
