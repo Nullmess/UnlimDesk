@@ -23,4 +23,7 @@ rm -rf "$out"
 mkdir -p "$out"
 cp "build/release/unlimdesk$ext" "$out/UnlimDesk$ext"
 
+# Nettoyage des artefacts intermédiaires
+rm -rf build/debug build/release build/CACHEDIR.TAG build/.rustc_info.json
+
 echo "Packaged in $out"
