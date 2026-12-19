@@ -53,29 +53,20 @@ To use this project, follow the steps below from the project directory.
 
 Install the [Rust toolchain](https://rustup.rs/). On Linux, also install the WebKitGTK packages required by Tauri, see the [Tauri prerequisites](https://v2.tauri.app/start/prerequisites/).
 
-```shell
-# Install Rust
-curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+### 2️⃣ Run and build the application
 
+```shell
 # Run UnlimDesk
 cargo run
-```
 
-### 2️⃣ Build the application
-
-The build must be run on the target operating system. The generated application is written to `build/`:
-
-- Windows: `build/UnlimDesk-windows-x64/`
-- Linux: `build/UnlimDesk-linux-x64/`
-- macOS: `build/UnlimDesk-macos-x64/`
-
-```shell
 # Build the application
-./src/package.sh
+cargo build
 
 # Remove the build output
 cargo clean
 ```
+
+The generated application is written to: `build/`
 
 ---
 
